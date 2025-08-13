@@ -1,0 +1,34 @@
+print("Hola mundo desde python")
+#variables numericas
+edad =25  #entero
+altura =1.75 #flotante
+bandera = True #boolean
+nombre ="bruno diaz" #String
+print("\nPrint tradicional")
+print("----------")
+print("mi nombre es:", nombre)
+print("mi edad es:", edad)
+print("mi altura es:", altura)
+print("estoy vivo:", bandera)
+#segunda forma de imprimir
+print("\nPrint moderno")
+print("----------")
+print(f"mi nombre es:{ nombre}")
+print(f"mi edad es:{ edad}")
+print(f"mi altura es:{ altura}")
+print(f"estoy vivo:{ bandera}")
+
+#entrada de datos
+print("\nentrada de datos")
+print("----------")
+nombre = input("igresa tu nombre: ")
+edad = int(input("ingresa tu edad: "))
+altura = float(input("ingresa tu altura "))
+bandera = input("estas vivo? (True/false): ")
+
+print("\nPrint moderno")
+print("----------")
+print(f"mi nombre es:{ nombre}")
+print(f"mi edad es:{ edad}")
+print(f"mi altura es:{ altura}")
+print(f"estoy vivo:{ bandera}")
